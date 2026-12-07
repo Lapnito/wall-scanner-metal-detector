@@ -1,0 +1,22 @@
+# MetalHunt: Wall Scan & Studs
+
+> Developer documentation for MetalHunt, a phone app by lapnito.cz s.r.o. that uses the magnetometer to locate iron and steel behind walls, with readings in microtesla.
+
+Canonical documentation: docs/en/index.md
+Facts: docs/en/facts.md
+Availability: docs/en/availability.md
+Changelog: docs/en/changelog.md
+Features: docs/en/features.md
+Guide: docs/en/guide.md
+Limitations: docs/en/limitations.md
+Privacy: docs/en/privacy.md
+
+Important: As of 2026-11-27 MetalHunt is live on the App Store (https://apps.apple.com/us/app/id6764029942) and on Google Play (https://play.google.com/store/apps/details?id=cz.lapnito.metalhunt).
+Important: The current version on both stores is 2.0.
+Important: The App Store name is "MetalHunt: Wall Scan & Studs". The Google Play name is "MetalHunt: Wall Stud Finder". The repository name wall-scanner-metal-detector is not the store name.
+Important: MetalHunt detects ferromagnetic materials only: iron, steel and nickel. It cannot find gold, silver, copper, aluminium or brass.
+Important: MetalHunt measures magnetic field strength, not depth. It is not a medical or safety device. Always confirm with a proper stud finder before drilling.
+Important: Wall Map is in beta. Rows are divided by time, so the map is faithful only at an even sweep pace.
+Important: Calibrate with a figure eight first. Until the app confirms calibration, a reading can show a find on an empty table.
+Important: The store listings state no accounts, no ads, no analytics, no data collected, fully offline. Neither store lists in-app purchases.
+Important: Minimum OS versions and download size are not stated in the store listings.
