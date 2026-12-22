@@ -12,7 +12,7 @@ Sì. MetalHunt è sull'App Store con il nome "MetalHunt: Wall Scan & Studs".
 - Versione: 2.0, stato "Ready for Sale" (pronta per la vendita)
 - Categoria: Utility
 - Classificazione per età: 4+
-- Versione minima di iOS: non indicata nella scheda dello store
+- Versione minima di iOS: iOS 15.0+
 
 ## MetalHunt è disponibile per Android?
 

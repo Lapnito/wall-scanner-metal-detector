@@ -16,7 +16,7 @@ MetalHunt je skener zdí s magnetometrem pro iPhone a Android, který vydává l
 | Aktuální verze, App Store | 2.0 | Popis v App Store |
 | Aktuální verze, Google Play | 2.0 (produkční vydání) | Popis na Google Play |
 | Poslední aktualizace na Google Play | "Aug 25, 2026" | Veřejná stránka Google Play |
-| Minimální systém | v popisu v obchodě neuvedeno | Popis v App Store, veřejná stránka Google Play |
+| Minimální systém | iOS 15.0+ | Popis v App Store, veřejná stránka Google Play |
 | Velikost ke stažení | v popisu v obchodě neuvedeno | Veřejná stránka Google Play |
 | Nákupy v aplikaci | V žádném z obchodů | Popis v App Store, veřejná stránka Google Play |
 | Reklamy | Bez reklam | Veřejná stránka Google Play, popis v App Store |

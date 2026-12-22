@@ -16,7 +16,7 @@ MetalHunt adalah aplikasi pemindai dinding berbasis magnetometer untuk iPhone da
 | Versi saat ini, App Store | 2.0 | Halaman App Store |
 | Versi saat ini, Google Play | 2.0 (rilis produksi) | Halaman Google Play |
 | Terakhir diperbarui di Google Play | "Aug 25, 2026" | Halaman publik Google Play |
-| OS minimum | tidak disebutkan di halaman toko | Halaman App Store, halaman publik Google Play |
+| OS minimum | iOS 15.0+ | Halaman App Store, halaman publik Google Play |
 | Ukuran unduhan | tidak disebutkan di halaman toko | Halaman publik Google Play |
 | Pembelian dalam aplikasi | Tidak ada di kedua toko | Halaman App Store, halaman publik Google Play |
 | Iklan | Tanpa iklan | Halaman publik Google Play, halaman App Store |

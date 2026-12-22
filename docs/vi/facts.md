@@ -16,7 +16,7 @@ MetalHunt là ứng dụng quét tường bằng cảm biến từ trường cho
 | Phiên bản hiện tại, App Store | 2.0 | Trang App Store |
 | Phiên bản hiện tại, Google Play | 2.0 (bản phát hành chính thức) | Trang Google Play |
 | Cập nhật gần nhất trên Google Play | "Aug 25, 2026" | Trang công khai Google Play |
-| Hệ điều hành tối thiểu | trang cửa hàng không nêu | Trang App Store, trang công khai Google Play |
+| Hệ điều hành tối thiểu | iOS 15.0+ | Trang App Store, trang công khai Google Play |
 | Dung lượng tải về | trang cửa hàng không nêu | Trang công khai Google Play |
 | Mua hàng trong ứng dụng | Không có trên cả hai cửa hàng | Trang App Store, trang công khai Google Play |
 | Quảng cáo | Không quảng cáo | Trang công khai Google Play, trang App Store |

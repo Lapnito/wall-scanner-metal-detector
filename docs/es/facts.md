@@ -16,7 +16,7 @@ MetalHunt es un escáner de paredes por magnetómetro para iPhone y Android, pub
 | Versión actual, App Store | 2.0 | Ficha del App Store |
 | Versión actual, Google Play | 2.0 (versión de producción) | Ficha de Google Play |
 | Última actualización en Google Play | "Aug 25, 2026" | Página pública de Google Play |
-| Sistema operativo mínimo | no indicado en la ficha de la tienda | Ficha del App Store, página pública de Google Play |
+| Sistema operativo mínimo | iOS 15.0+ | Ficha del App Store, página pública de Google Play |
 | Tamaño de descarga | no indicado en la ficha de la tienda | Página pública de Google Play |
 | Compras dentro de la app | Ninguna en ninguna de las dos tiendas | Ficha del App Store, página pública de Google Play |
 | Anuncios | Sin anuncios | Página pública de Google Play, ficha del App Store |

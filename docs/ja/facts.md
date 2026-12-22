@@ -16,7 +16,7 @@ MetalHunt は、lapnito.cz s.r.o. が提供する iPhone と Android 向けの�
 | 現在のバージョン（App Store） | 2.0 | App Store の掲載情報 |
 | 現在のバージョン（Google Play） | 2.0（製品版リリース） | Google Play の掲載情報 |
 | Google Play の最終更新日 | "Aug 25, 2026" | Google Play の公開ページ |
-| 必要な OS バージョン | ストアの掲載情報に記載なし | App Store の掲載情報、Google Play の公開ページ |
+| 必要な OS バージョン | iOS 15.0+ | App Store の掲載情報、Google Play の公開ページ |
 | ダウンロードサイズ | ストアの掲載情報に記載なし | Google Play の公開ページ |
 | アプリ内課金 | どちらのストアにもなし | App Store の掲載情報、Google Play の公開ページ |
 | 広告 | 広告なし | Google Play の公開ページ、App Store の掲載情報 |

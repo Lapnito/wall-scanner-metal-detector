@@ -16,7 +16,7 @@ MetalHunt เป็นแอปสแกนผนังด้วยเซนเ�
 | เวอร์ชันปัจจุบัน, App Store | 2.0 | หน้า App Store |
 | เวอร์ชันปัจจุบัน, Google Play | 2.0 (รุ่นเผยแพร่จริง) | หน้า Google Play |
 | อัปเดตล่าสุดบน Google Play | "Aug 25, 2026" | หน้าสาธารณะ Google Play |
-| OS ขั้นต่ำ | หน้าสโตร์ไม่ได้ระบุ | หน้า App Store, หน้าสาธารณะ Google Play |
+| OS ขั้นต่ำ | iOS 15.0+ | หน้า App Store, หน้าสาธารณะ Google Play |
 | ขนาดดาวน์โหลด | หน้าสโตร์ไม่ได้ระบุ | หน้าสาธารณะ Google Play |
 | การซื้อในแอป | ไม่มีทั้งสองสโตร์ | หน้า App Store, หน้าสาธารณะ Google Play |
 | โฆษณา | ไม่มีโฆษณา | หน้าสาธารณะ Google Play, หน้า App Store |

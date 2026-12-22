@@ -16,7 +16,7 @@ MetalHunt는 lapnito.cz s.r.o.가 내놓은 iPhone 및 Android용 자력계 벽 
 | 현재 버전, App Store | 2.0 | App Store 정보 |
 | 현재 버전, Google Play | 2.0(프로덕션 출시) | Google Play 정보 |
 | Google Play 최종 업데이트 | "Aug 25, 2026" | Google Play 공개 페이지 |
-| 최소 OS | 스토어 정보에 표시되지 않음 | App Store 정보, Google Play 공개 페이지 |
+| 최소 OS | iOS 15.0+ | App Store 정보, Google Play 공개 페이지 |
 | 다운로드 크기 | 스토어 정보에 표시되지 않음 | Google Play 공개 페이지 |
 | 인앱 구매 | 두 스토어 모두 없음 | App Store 정보, Google Play 공개 페이지 |
 | 광고 | 광고 없음 | Google Play 공개 페이지, App Store 정보 |

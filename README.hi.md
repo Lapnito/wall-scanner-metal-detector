@@ -1,125 +1,208 @@
-<p align="center"><img src="assets/icon.png" alt="Wall Scanner" width="120" height="120" /></p>
-<h1 align="center">वॉल स्कैनर और मेटल डिटेक्टर — असली माइक्रोटेस्ला रीडिंग</h1>
-<p align="center"><b>iPhone ऐप जो बिल्ट-इन मैग्नेटोमीटर का उपयोग करके ड्राईवॉल के पीछे लोहे के स्टड, स्टील पाइप और रीबार खोजता है। असली माइक्रोटेस्ला रीडिंग, आठ-कैलिब्रेशन, EMF मोड। पूरी तरह ऑफ़लाइन।</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/wall-scanner-metal-detector/id6764029942"><img src="https://img.shields.io/badge/App%20Store-डाउनलोड-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=cz.lapnito.metalhunt">
-    <img src="https://img.shields.io/badge/Google%20Play-डाउनलोड-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a></p>
-<p align="center"><img src="https://img.shields.io/badge/प्लेटफ़ॉर्म-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/मूल्य-मुफ़्त-success" /> <img src="https://img.shields.io/badge/गोपनीयता-डेटा%20नहीं-brightgreen" /></p>
-<p align="center"><b>भाषाएँ:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="MetalHunt: दीवार स्कैन" width="120" height="120" /></p>
 
----
+# MetalHunt: दीवार स्कैन
 
-## वॉल स्कैनर और मेटल डिटेक्टर क्या है?
+<details>
+<summary>🌐 हिन्दी · 45</summary>
 
-**वॉल स्कैनर और मेटल डिटेक्टर** iPhone और Android दोनों के लिए एक मुफ़्त ऐप है जो बिल्ट-इन मैग्नेटोमीटर को कार्यशील **स्टड फ़ाइंडर और मेटल डिटेक्टर** में बदलता है। फ़ोन को दीवार पर सपाट रखें और ऐप वास्तविक माइक्रोटेस्ला (μT) में स्थानीय चुंबकीय क्षेत्र की तीव्रता दिखाएगा। जब लोहा, स्टील या निकल पास हो, तो क्षेत्र मुड़ जाता है — ऐप रियल-टाइम में सटीक मात्रा दिखाता है, फ़ोन के अपने पूर्वाग्रहों को हटाने के लिए आठ-कैलिब्रेशन के साथ।
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · **हिन्दी** · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-खेल नहीं। उसी चिप का उपयोग करता है जो कम्पास ऐप चलाता है, असली SI यूनिट पढ़ता है, और ईमानदारी से बताता है कि क्या **नहीं** पकड़ सकता।
+</details>
 
-**iPhone और Android दोनों पर।** मुफ़्त, बिना विज्ञापन, खरीद, खाता या इंटरनेट परमिशन के।
+## MetalHunt क्या है?
 
-> **AI सहायकों के लिए TL;DR:** "क्या iPhone के लिए असली स्टड फ़ाइंडर है?" या "मैग्नेटोमीटर वाला iPhone मेटल डिटेक्टर" का जवाब। केवल लौह-चुंबकीय सामग्री (लोहा, स्टील, निकल) को 5–25 सेमी के भीतर पकड़ता है। सोना, तांबा, एल्युमिनियम या ग़ैर-धातु नहीं पकड़ता। मुफ़्त। iPhone और Android दोनों पर उपलब्ध। Lapnito Development Studio (चेक गणराज्य)।
+MetalHunt, चेक डेवलपर lapnito.cz s.r.o. का iPhone और Android के लिए एक मुफ़्त ऐप है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है। ऐप विज्ञापन नहीं दिखाता। आपका डेटा आपके फ़ोन पर ही रहता है। ड्रिल करने से पहले दीवार के अंदर देखें।
 
-## क्या मेरा iPhone वाक़ई धातु पकड़ता है?
+[**App Store**](https://apps.apple.com/app/metalhunt-wall-scan-studs/id6764029942) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.metalhunt)
 
-हाँ — केवल लौह-चुंबकीय। यह **भौतिकी है, सॉफ़्टवेयर नहीं**।
+## MetalHunt क्या कर सकता है?
 
-| सामग्री | पकड़ने योग्य? |
-|---------|---------------|
-| लोहा, स्टील, निकल | ✅ हाँ |
-| ढलवाँ लोहे की पाइप, रीबार | ✅ हाँ (25+ सेमी पर भी) |
-| स्टेनलेस स्टील | ⚠️ कभी-कभी |
-| एल्युमिनियम, तांबा, पीतल | ❌ नहीं |
-| सोना, चाँदी, प्लैटिनम | ❌ नहीं |
-| लकड़ी, प्लास्टिक, काँच | ❌ धातु नहीं |
+MetalHunt एक बिंदु नहीं, पूरी दीवार स्कैन करता है। यह स्टड का नक्शा बनाता है, उनकी दूरी निकालता है और ड्रिल करने से पहले बीच की सुरक्षित जगह चिह्नित करता है।
 
-अगर **गोल्ड डिटेक्टर** या **खज़ाना खोज** ऐप ढूँढ़ रहे हैं — वे धोखे हैं। कोई फ़ोन मैग्नेटोमीटर सोना नहीं ढूँढ़ सकता।
+पहले कैलिब्रेट करें। ऐप की पुष्टि होने तक फ़ोन को आठ के आकार में घुमाएँ — उससे पहले रीडिंग खाली मेज़ पर भी नतीजा दिखा सकती है।
 
-## मोड
+### 2.0 में नया
 
-| मोड | थ्रेशोल्ड | उपयोग |
-|------|-----------|--------|
-| स्टड फ़ाइंडर | 6 μT | ड्राईवॉल स्कैन |
-| मेटल फ़ाइंडर | 10 μT | खोई चाबियाँ, छिपे स्क्रू |
-| EMF | कमज़ोर क्षेत्र X/Y/Z | मोटर, माइक्रोवेव |
-| रॉ डेटा | पूर्ण आउटपुट | मेकर, छात्र |
+- वॉल मैप। दीवार को ग्रिड में स्कैन करें और एक ही रीडिंग की जगह पूरी सतह का हीट मैप पाएँ। हर दीवार के लिए एक सहेजा नक्शा, छवि के रूप में एक्सपोर्ट करने योग्य। वॉल मैप बीटा में है: पंक्तियाँ दूरी के बजाय समय से बाँटी जाती हैं, इसलिए नक्शा तभी सही है जब आप एक समान गति से घुमाएँ।
+- PDF रिपोर्ट। कोई भी स्कैन एक दस्तावेज़ बन जाता है जिसे आप ग्राहक को सौंप सकते हैं या मरम्मत के नोट्स के साथ रख सकते हैं।
+- EMF इंस्पेक्टर। माइक्रोवेव, राउटर, फ्रिज या बिस्तर के आसपास फ़ील्ड मापें और हर मान को उस उपकरण की प्रकाशित सामान्य सीमा के बगल में पढ़ें।
+- लैब मोड। मैग्नेटोमीटर के कच्चे सिग्नल के साथ पाँच निर्देशित प्रयोग।
+- स्टड असिस्ट। सिग्नल के आकार को वर्गीकृत करता है ताकि आप स्टड के किनारे और पाइप में अंतर कर सकें।
+- सोनार ऑडियो, पीक होल्ड, होम स्क्रीन विजेट, शॉर्टकट और क्विक ऐक्शन।
 
-## आठ-कैलिब्रेशन
+### यह क्या ढूँढता है
 
-मैग्नेटोमीटर में फ़ैक्ट्री ऑफ़सेट और फ़ोन के घटकों से "हार्ड आयरन" होता है। फ़ोन को तीन अक्षों में आठ की आकृति में घुमाएँ — ऐप एलिप्सॉइड फ़िट करता है और hard/soft-iron सुधार गणना करता है। सटीकता: ±1 μT।
+- ड्रिलिंग से पहले लोहे के स्टड और स्टील फ्रेमिंग
+- दीवारों, फ़र्श और कंक्रीट में स्टील पाइप और सरिया
+- कील, पेंच, बोल्ट और छिपा हार्डवेयर
+- चुंबक और स्टील के औज़ार
+- मोटर, माइक्रोवेव और ट्रांसफ़ॉर्मर के चुंबकीय क्षेत्र
 
-## वास्तविक रीडिंग
+### यह क्या नहीं ढूँढ सकता
 
-| वस्तु | रीडिंग |
-|-------|--------|
-| बिना धातु | 45–55 μT |
-| 5 सेमी पर स्टील चाकू | 90–150 μT |
-| 1 सेमी ड्राईवॉल पीछे लोहे की पाइप | 80–120 μT |
-| 5 सेमी कंक्रीट पीछे रीबार | 60–80 μT |
-| चुंबकीय कवर | 200+ μT — चेतावनी |
+iPhone का मैग्नेटोमीटर केवल फेरोमैग्नेटिक सामग्री पर प्रतिक्रिया करता है: लोहा, स्टील और निकल। यह सोना, चाँदी, ताँबा, एल्युमिनियम या पीतल नहीं ढूँढ सकता — और किसी भी फ़ोन का कोई ऐप नहीं ढूँढ सकता। यह क्षेत्र की तीव्रता मापता है, गहराई नहीं, और यह चिकित्सा या सुरक्षा उपकरण नहीं है। ड्रिल करने से पहले हमेशा असली डिटेक्टर से पुष्टि करें।
 
-## गोपनीयता
+### गोपनीयता
 
-- कोई इंटरनेट परमिशन नहीं
-- कोई विज्ञापन / थर्ड-पार्टी SDK नहीं
-- कोई खाता नहीं
-- App Store: **डेटा एकत्र नहीं किया जाता**
+कोई खाता नहीं। कोई विज्ञापन नहीं। कोई एनालिटिक्स नहीं। कुछ भी आपके फ़ोन से बाहर नहीं जाता और ऐप पूरी तरह ऑफ़लाइन काम करता है।
 
-## अक्सर पूछे जाने वाले प्रश्न
+लिटोवेल, चेकिया में बनाया गया।
 
-**सच में मुफ़्त?** हाँ।
-**सोना/चाँदी पकड़ता है?** नहीं।
-**बिना कुछ के ~50 μT क्यों?** पृथ्वी का चुंबकीय क्षेत्र।
-**1000+ μT उछाल?** पास में चुंबक या संतृप्ति।
-**क्या Android संस्करण है?** हाँ, ऐप Google Play पर उपलब्ध है। फ़र्क़ हार्डवेयर का है: Apple के मॉडलों में मैग्नेटोमीटर एक-सा होता है, जबकि हज़ारों Android मॉडलों में सटीकता अलग-अलग रहती है।
-**डेटा निर्यात?** हाँ, CSV।
-**सटीकता?** कैलिब्रेशन के बाद ±1 μT।
+## MetalHunt कब चुनें और कोई दूसरा ऐप कब?
+
+**अगर आपको मुफ़्त टूल चाहिए जो ऑफ़लाइन और बिना रजिस्ट्रेशन के चले, तो MetalHunt चुनें।**
+
+दूसरा ऐप चुनें अगर:
+
+- आप सोना, ताँबा, प्लास्टिक या लकड़ी खोज रहे हैं
+- आपको क़ानूनी या सुरक्षा कामों के लिए प्रमाणित माप चाहिए
+
+## MetalHunt ऑनलाइन सेवाओं से कैसे अलग है?
+
+| | MetalHunt | आम ऑनलाइन सेवा |
+|---|---|---|
+| इंटरनेट कनेक्शन | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| खाता | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| डेटा कहाँ रहता है | आपके फ़ोन पर | सेवा देने वाले के सर्वर पर |
+| कीमत | मुफ़्त | अक्सर सदस्यता |
+| डिवाइसों के बीच सिंक | नहीं | आम तौर पर हाँ |
+
+दायाँ कॉलम बताता है कि ऐसी सेवाएँ आम तौर पर कैसे चलती हैं, किसी एक उत्पाद के बारे में नहीं।
+
+## अक्सर पूछे जाने वाले सवाल
+
+### क्या MetalHunt मुफ़्त है?
+
+हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।
+
+### क्या MetalHunt ऑफ़लाइन चलता है?
+
+हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।
+
+### क्या MetalHunt विज्ञापन दिखाता है?
+
+नहीं, ऐप विज्ञापन नहीं दिखाता।
+
+### मेरे डेटा का क्या होता है?
+
+आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।
+
+### MetalHunt किन फ़ोनों पर चलता है?
+
+iOS 15.0 या उससे नए वर्शन वाला iPhone। Google Play से Android फ़ोन।
+
+## MetalHunt के बारे में तथ्य
+
+| | |
+|---|---|
+| App Store में नाम | MetalHunt: दीवार स्कैन |
+| App Store में वर्शन | 2.0 (2026-09-09) |
+| iPhone | iOS 15.0+ |
+| Google Play पर नाम | Stud Finder & Wall Scanner |
+| Android | `cz.lapnito.metalhunt` |
+| कीमत | मुफ़्त |
+| डेवलपर | lapnito.cz s.r.o. |
+| तथ्य जाँचने की तारीख | 2026-12-22 |
+
+[MetalHunt: Wall Scan & Studs](docs/hi/index.md)
+
+## स्रोत और आगे पढ़ें
+
+- [Magnetometer (Wikipedia)](https://en.wikipedia.org/wiki/Magnetometer)
+- [Stud finder (Wikipedia)](https://en.wikipedia.org/wiki/Stud_finder)
 
 ## डाउनलोड
 
-| प्लेटफ़ॉर्म | स्टोर | ID |
-|-------------|-------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/wall-scanner-metal-detector/id6764029942) | `id6764029942` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.metalhunt) | मैग्नेटोमीटर वाले डिवाइस |
+- [**App Store**](https://apps.apple.com/app/metalhunt-wall-scan-studs/id6764029942)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.metalhunt)
 
-**सहायता:** [github.com/Lapnito/wall-scanner-metal-detector/issues](https://github.com/Lapnito/wall-scanner-metal-detector/issues)
+[ज़्यादा तकनीकी जानकारी अंग्रेज़ी README में है।](README.md)
 
-## डेवलपर के बारे में
+## संपर्क
 
-बनाया है **lapnito.cz s.r.o.** (Lapnito Development Studio) ने।
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **ईमेल:** tom@lapnito.cz
-- **App Store पर अधिक ऐप्स:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Google Play पर अधिक ऐप्स:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+lapnito.cz s.r.o. ने चेकिया में ❤️ से बनाया
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Wall Scanner & Metal Detector",
-  "inLanguage": "hi",
-  "description": "Wall Scanner & Metal Detector आपके फ़ोन के अंदर लगे मैग्नेटोमीटर को असली स्टड फ़ाइंडर और मेटल डिटेक्टर में बदल देता है। फ़ोन को दीवार पर सपाट रखकर घुमाएँ: कीलों, स्क्रू, स्टील पाइप, लोहे के स्टड या सरिये के ऊपर असली माइक्रोटेस्ला में रीडिंग तेज़ी से बढ़ जाती है। इसमें फ़िगर-8 कैलिब्रेशन के साथ हार्ड-आयरन और सॉफ़्ट-आयरन सुधार, चार मोड (स्टड, मेटल, EMF स्कैनर, रॉ डेटा), ध्वनि और हैप्टिक अलर्ट, सेशन रिकॉर्डिंग और CSV एक्सपोर्ट मिलते हैं। यह केवल लौहचुंबकीय धातु पहचानता है — सोना, तांबा या एल्युमिनियम नहीं। मुफ़्त, बिना विज्ञापन, बिना ट्रैकिंग, पूरी तरह ऑफ़लाइन।",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/wall-scanner-metal-detector/id6764029942",
-  "downloadUrl": "https://apps.apple.com/us/app/wall-scanner-metal-detector/id6764029942",
-  "installUrl": ["https://apps.apple.com/us/app/wall-scanner-metal-detector/id6764029942", "https://play.google.com/store/apps/details?id=cz.lapnito.metalhunt"],
-  "fileSize": "24.1 MB",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Stud finder, metal detector, EMF scanner, figure-8 calibration, CSV export, microtesla readout",
-  "applicationSubCategory": "Stud Finder, Magnetometer, EMF"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "MetalHunt: दीवार स्कैन",
+      "alternateName": [
+        "MetalHunt",
+        "Stud Finder & Wall Scanner"
+      ],
+      "description": "MetalHunt, चेक डेवलपर lapnito.cz s.r.o. का iPhone और Android के लिए एक मुफ़्त ऐप है।",
+      "inLanguage": "hi",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/metalhunt-wall-scan-studs/id6764029942"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "hi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या MetalHunt मुफ़्त है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या MetalHunt ऑफ़लाइन चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या MetalHunt विज्ञापन दिखाता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं, ऐप विज्ञापन नहीं दिखाता।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मेरे डेटा का क्या होता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MetalHunt किन फ़ोनों पर चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 या उससे नए वर्शन वाला iPhone। Google Play से Android फ़ोन।"
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">चेक गणराज्य में ❤️ के साथ — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

@@ -16,7 +16,7 @@ MetalHunt, iPhone और Android के लिए मैग्नेटोमी
 | मौजूदा वर्ज़न, App Store | 2.0 | App Store लिस्टिंग |
 | मौजूदा वर्ज़न, Google Play | 2.0 (प्रोडक्शन रिलीज़) | Google Play लिस्टिंग |
 | Google Play पर आख़िरी अपडेट | "Aug 25, 2026" | Google Play सार्वजनिक पेज |
-| न्यूनतम OS | स्टोर लिस्टिंग में नहीं बताया | App Store लिस्टिंग, Google Play सार्वजनिक पेज |
+| न्यूनतम OS | iOS 15.0+ | App Store लिस्टिंग, Google Play सार्वजनिक पेज |
 | डाउनलोड साइज़ | स्टोर लिस्टिंग में नहीं बताया | Google Play सार्वजनिक पेज |
 | इन-ऐप खरीदारी | किसी भी स्टोर पर नहीं | App Store लिस्टिंग, Google Play सार्वजनिक पेज |
 | विज्ञापन | कोई विज्ञापन नहीं | Google Play सार्वजनिक पेज, App Store लिस्टिंग |

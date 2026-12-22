@@ -16,7 +16,7 @@ MetalHunt, lapnito.cz s.r.o. tarafından yayınlanan, iPhone ve Android için ma
 | Güncel sürüm, App Store | 2.0 | App Store sayfası |
 | Güncel sürüm, Google Play | 2.0 (üretim sürümü) | Google Play sayfası |
 | Google Play'de son güncelleme | "Aug 25, 2026" | Google Play herkese açık sayfası |
-| En düşük işletim sistemi | mağaza sayfasında belirtilmemiş | App Store sayfası, Google Play herkese açık sayfası |
+| En düşük işletim sistemi | iOS 15.0+ | App Store sayfası, Google Play herkese açık sayfası |
 | İndirme boyutu | mağaza sayfasında belirtilmemiş | Google Play herkese açık sayfası |
 | Uygulama içi satın alma | İki mağazada da yok | App Store sayfası, Google Play herkese açık sayfası |
 | Reklamlar | Reklam yok | Google Play herkese açık sayfası, App Store sayfası |

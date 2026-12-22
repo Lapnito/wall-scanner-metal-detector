@@ -16,7 +16,7 @@ MetalHunt 是一款适用于 iPhone 和 Android 的磁力计墙体探测应用�
 | 当前版本，App Store | 2.0 | App Store 页面 |
 | 当前版本，Google Play | 2.0（正式版） | Google Play 页面 |
 | Google Play 最近更新 | "Aug 25, 2026" | Google Play 公开页面 |
-| 最低系统版本 | 商店页面未注明 | App Store 页面、Google Play 公开页面 |
+| 最低系统版本 | iOS 15.0+ | App Store 页面、Google Play 公开页面 |
 | 下载大小 | 商店页面未注明 | Google Play 公开页面 |
 | 应用内购买 | 两个商店均无 | App Store 页面、Google Play 公开页面 |
 | 广告 | 无广告 | Google Play 公开页面、App Store 页面 |
